@@ -1,0 +1,30 @@
+body{
+    background: azure;
+}
+
+h1,h2{
+    color: darkblue;
+    text-align: center;
+}
+
+.imagen_ancho{
+    width: 100%
+}
+
+p{
+    text-align: justify;
+    font-size: 13pt;
+}
+
+a{
+    color: red;
+    font-size: 20pt;
+}
+
+.a1{
+    width: 20%;
+}
+
+div{
+    text-align: center;
+}

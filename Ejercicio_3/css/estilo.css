@@ -1,0 +1,26 @@
+h1,h2,h3{
+    text-align: center;
+    color: darkgreen;
+}
+
+.banner{
+    width: 90%;
+}
+
+.p{
+    text-align: justify;
+    font-size: 15pt;
+    color: gray;
+}
+
+div{
+    text-align: center;
+}
+.center_h{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.ancho-40{
+    width: 40%;
+}
